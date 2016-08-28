@@ -60,5 +60,19 @@ or
 
 Now your device should reboot, and your PBD version of Android is installed!
 
+##Building Apps and Platform_Libraries
+For adding libraries, Android Open Source Project(AOSP) provides an example library named PlatformLibrary under the path device/sample/frameworks/PlatformLibrary which was used as a skeleton for the PBD library. The advantage to developers of being apple to add custom libraries to the device/sample folder is that their own classes and methods will be available to apps without having to alter or deal with the Android core framework.
 
-
+If you want to build apps and libraries within AOSP to test the new system:  
+go to the AOSP root dir.  
+`make com.example.android.pbd`  
+got to the app folder  
+`mm`  
+go to ask folder out/target/product/deb/system/app and set up adb to run it as root user:  
+`adb root`  
+`adb remount`  
+push the app to the device  
+`adb push Hello.apk /system/app`   
+// using similar methods
+// push the jar file from out/target/product/deb/system/framework to /system/framework
+// push the xml file to /system/etc/permissions
