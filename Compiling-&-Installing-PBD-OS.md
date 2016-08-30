@@ -2,7 +2,7 @@
 
 Android version: android-5.0.2_r1  
 Build Environment: Ubuntu 12.04  
-Device: Nexus 7 2013-Mobile
+Device: Nexus 7 2013-Mobile  
 Sync_gateway: couchbase-sync-gateway-enterprise_1.2.1-4_x86_64  
 Couchbase Server: couchbase-server-enterprise_4.5.0-ubuntu12.04_amd64
 
