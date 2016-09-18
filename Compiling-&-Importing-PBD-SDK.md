@@ -2,7 +2,7 @@
 Make sure the PBD code and the original AOSP is merged correctly.  
 Go the the root directory of you AOSP folder, and execute the followings:   
 `. build/envsetup.sh`  
-`lunch sdk-eng`  
+`lunch sdk-eng`  or `lunch sdk_x86-eng`
 `make update-api`  
 `make sdk` or `make -j6 sdk`
 
